@@ -51,7 +51,7 @@ const Credentials = () => {
         {
           title: "NPTEL Mechanical Engineering Certification",
           src: "/assets/certificates/NOC26ME141S1184204004.pdf",
-          preview: "/assets/certificates/previews/NOC26ME141S1184204004.jpg",
+          preview: "/assets/certificates/previews/NOC26ME141S1184204004_page-0001.jpg",
         },
       ],
     },
@@ -146,13 +146,13 @@ const Credentials = () => {
         },
         {
           title: "Tobacco Pledge Certificate",
-          src: "/assets/certificates/Tobacco Pledge.jpeg",
-          preview: "/assets/certificates/Tobacco Pledge.jpeg",
+          src: "/assets/certificates/Tobacco Pledge.pdf",
+          preview: "/assets/certificates/previews/Tobacco Pledge.jpeg",
         },
         {
           title: "FundMyCrazy Certificate",
-          src: "/assets/certificates/FundMyCrazy-Certificate-Abdul-Karim-Kamal-S.png",
-          preview: "/assets/certificates/FundMyCrazy-Certificate-Abdul-Karim-Kamal-S.png",
+          src: "/assets/certificates/FundMyCrazy-Certificate-Abdul-Karim-Kamal-S.pdf",
+          preview: "/assets/certificates/previews/FundMyCrazy-Certificate-Abdul-Karim-Kamal-S.png",
         },
       ],
     },
