@@ -3,12 +3,12 @@ const Credentials = () => {
     {
       title: "Infosys Springboard",
       certificates: [
-         {
+        {
           title: "Basics of Python",
           src: "/assets/certificates/infosys-python-basics.pdf",
           preview: "/assets/certificates/previews/infosys-python-basics.jpg",
         },
-         {
+        {
           title: "TechA Python Developer Certification",
           src: "/assets/certificates/infosys-techa-python.pdf",
           preview: "/assets/certificates/previews/infosys-techa-python.jpg",
@@ -23,23 +23,22 @@ const Credentials = () => {
           src: "/assets/certificates/infosys-programming-java.pdf",
           preview: "/assets/certificates/previews/infosys-programming-java.jpg",
         },
-         {
+        {
           title: "Programming in C++ Course",
           src: "/assets/certificates/infosys-cpp-course.pdf",
           preview: "/assets/certificates/previews/infosys-cpp-course.jpg",
         },
-       
       ],
     },
     {
       title: "NPTEL Online Certifications",
       certificates: [
-         {
+        {
           title: "Stress Management",
           src: "/assets/certificates/stress-management.pdf",
           preview: "/assets/certificates/previews/stress-management.jpg",
         },
-         {
+        {
           title: "Enhancing Soft Skills and Personality",
           src: "/assets/certificates/enhancing-soft-skills-and-personality.pdf",
           preview: "/assets/certificates/previews/enhancing-soft-skills-and-personality.jpg",
@@ -48,24 +47,28 @@ const Credentials = () => {
           title: "Organizational Behaviour",
           src: "/assets/certificates/organizational-behaviour.pdf",
           preview: "/assets/certificates/previews/organizational-behaviour.jpg",
-        },   
+        },
+        {
+          title: "NPTEL Mechanical Engineering Certification",
+          src: "/assets/certificates/NOC26ME141S1184204004.pdf",
+          preview: "/assets/certificates/previews/NOC26ME141S1184204004.jpg",
+        },
       ],
     },
     {
       title: "Technical & Skill Development",
       certificates: [
-       
         {
           title: "Nestlé E-learning | Resilience",
           src: "/assets/certificates/nestle-resilience-course.pdf",
           preview: "/assets/certificates/previews/nestle-resilience-course.jpg",
         },
-         {
+        {
           title: "Generative AI Mastermind",
           src: "/assets/certificates/outskill-course.pdf",
           preview: "/assets/certificates/previews/outskill-course.jpg",
         },
-         {
+        {
           title: "Cybersecurity Course",
           details: "Cisco · 2024",
           src: "/assets/certificates/cisso-cyber-security.pdf",
@@ -76,11 +79,11 @@ const Credentials = () => {
           src: "/assets/certificates/skillathon-course.pdf",
           preview: "/assets/certificates/previews/skillathon-course.jpg",
         },
-         {
-           title: "Junior Robot Operator and Programmer",
-           src: "/assets/certificates/junior-robot-operator-programmer.pdf",
-           preview: "/assets/certificates/previews/junior-robot-operator-programmer.jpg",
-         },
+        {
+          title: "Junior Robot Operator and Programmer",
+          src: "/assets/certificates/junior-robot-operator-programmer.pdf",
+          preview: "/assets/certificates/previews/junior-robot-operator-programmer.jpg",
+        },
         {
           title: "MySQL DBMS",
           src: "/assets/certificates/dbms-online-course.pdf",
@@ -101,22 +104,22 @@ const Credentials = () => {
     {
       title: "Other Certificates",
       certificates: [
-         {
+        {
           title: "Google Quiz Competition",
           src: "/assets/certificates/google-quiz-competition.pdf",
           preview: "/assets/certificates/previews/google-quiz-competition.jpg",
         },
-         {
+        {
           title: "Narcotics: Say No to Drugs Certificate",
           src: "/assets/certificates/narcotics-say-no-to-drugs.pdf",
           preview: "/assets/certificates/previews/narcotics-say-no-to-drugs.jpg",
         },
-         {
+        {
           title: "ICAT Participation Certificate",
           src: "/assets/certificates/icat-participation.pdf",
           preview: "/assets/certificates/previews/icat-participation.jpg",
         },
-         {
+        {
           title: "RBI Quiz Certificate",
           src: "/assets/certificates/rbi-quiz.pdf",
           preview: "/assets/certificates/previews/rbi-quiz.jpg",
@@ -140,6 +143,16 @@ const Credentials = () => {
           title: "Indian Democracy Quiz Certificate",
           src: "/assets/certificates/indian-democracy-quiz.pdf",
           preview: "/assets/certificates/previews/indian-democracy-quiz.jpg",
+        },
+        {
+          title: "Tobacco Pledge Certificate",
+          src: "/assets/certificates/Tobacco Pledge.jpeg",
+          preview: "/assets/certificates/Tobacco Pledge.jpeg",
+        },
+        {
+          title: "FundMyCrazy Certificate",
+          src: "/assets/certificates/FundMyCrazy-Certificate-Abdul-Karim-Kamal-S.png",
+          preview: "/assets/certificates/FundMyCrazy-Certificate-Abdul-Karim-Kamal-S.png",
         },
       ],
     },
@@ -170,12 +183,12 @@ const Credentials = () => {
       title: "Ashok Leyland Internship Certificate",
       type: "image",
     },
-     {
+    {
       src: "/assets/projects/maruti-suzuki-internship.jpg",
       title: "Maruti Suzuki Internship Certificate",
       type: "image",
     },
-     {
+    {
       src: "/assets/projects/kannan-tools-and-dies-internship.jpg",
       title: "Kannan Tools and Dies Internship Certificate",
       type: "image",
@@ -190,7 +203,6 @@ const Credentials = () => {
       title: "Titan Company Internship Certificate",
       type: "image",
     },
-
   ];
 
   // Reusable grid layout for the sections
